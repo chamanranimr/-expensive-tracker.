@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>💰 Expense Tracker</h1>
+
+        <div class="balance">
+            <h2>Total Expenses</h2>
+            <p id="total">₹0</p>
+        </div>
+
+        <div class="form">
+            <input type="text" id="expenseName" placeholder="Expense name">
+
+            <input type="number" id="amount" placeholder="Amount">
+
+            <input type="date" id="date">
+
+            <select id="category">
+                <option value="">Select Category</option>
+                <option value="Food">Food</option>
+                <option value="Travel">Travel</option>
+                <option value="Shopping">Shopping</option>
+                <option value="Education">Education</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <button onclick="addExpense()">Add Expense</button>
+        </div>
+
+        <h2>Expense History</h2>
+
+<div class="filters">
+
+    <input
+        type="text"
+        id="search"
+        placeholder="🔍 Search expense..."
+        oninput="filterExpenses()"
+    >
+
+    <select id="filterCategory" onchange="filterExpenses()">
+        <option value="All">All Categories</option>
+        <option value="Food">Food</option>
+        <option value="Travel">Travel</option>
+        <option value="Shopping">Shopping</option>
+        <option value="Education">Education</option>
+        <option value="Other">Other</option>
+    </select>
+
+    <ul id="expenseList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
